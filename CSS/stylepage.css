@@ -1,0 +1,59 @@
+/*Paleta de cores*/
+:root {
+    --bege: #f5f0e1;
+    --azul-grego: #4a90e2;
+    --dourado: #cfa13f;
+    --branco: #ffffff;
+    --cinza-texto: #333333;
+    --azulpetroleo: #234e7e;
+}
+/*Etilização do fundo e posicionamento da caixa de entrada e fontes*/
+body{
+ background-color: var(--dourado);
+ padding: 0;
+ margin: 0;
+ height: 100vh;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ background: linear-gradient(135deg, var(--dourado), var(--azulpetroleo));
+ font-family: 'Poppins', sans-serif;
+}
+/*Estilização  da Logo e conteudo dentro do Painel de entrada*/
+.conteudo{
+    text-align: center;
+    background-color: var(--branco);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 1.5 ease;
+}
+    /*Estiliazação do Titulo e do botão para entrar*/
+h1{
+    color: #3b6ea5;
+    margin-bottom: 30px; 
+}
+button{
+    background-color: #d4af37;
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3, backgroundcolor 0.3s;
+}
+/*Efeito de Sombramento quando o cursos passa no botão*/
+button:hover{
+    background-color: #c79c2e;
+    transform: scale((1.05));
+}
+/* Animação da Opacidade*/
+    @keyframes fadeIn{
+    from{ opacity: 0; transform: translateY(30px);}
+    to{opacity: 1; transform: translate(0); }
+}
+/* Tamanho da Logo*/
+#logo{
+    height: 300px;
+}

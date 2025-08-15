@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Titulo da Guia e Conexões com css e JavaScript-->
+    <title>A Musa das Pitágoras</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/musa.css">
+    <script src="JS/funcoes.js"></script>
+</head>
+<body>
+    <!--Menu-->
+    <header>
+    
+    <nav>
+        <ul>
+            <!--Os Tópicos dos Menus-->
+            <li><a href="conheca.html">Conheça!</a></li>
+            <li><a href="saibamais.html">Aprenda+!</a></li>
+            <li><a href="quemsomos.html">Quem somos?</a></li>
+        </ul>
+    </nav> 
+            <!--Faixa do Título-->
+            <div id="faixa">
+            <h1> A Musa das Pitágoras</h1>
+            <p>Deixe a Musa calcular a Hipotenusa!</p>
+            </div>
+    </header>
+    <main>
+        <!--Imagem da Musa, inserção dos valores e divs organizadas com labels e botão de input-->
+        <section class="calculadora">
+        <!--O form-->
+        <form>
+        <div class="form-horizontal"><!--Organização de forma horizontal da musa e os campos para o preenchimento dos catetos-->
+            <img id="musa" src="IMG/Musa_Padrão.png" alt="Musa">
+            <!--Balão~de dialõgo dela =D-->
+            <div class="musa-com-balao">
+            <div id="balao" class="balao-fala">Olá! Vamos calcular!</div>
+        </div>
+        <!--Para indserir os Catetos-->
+        <div class="campos">
+        <h2>Digite os valores dos catetos para a Musa!</h2>
+        <label for="cat1">Digite o primeiro cateto</label> 
+        <input type="number" id="cat1" placeholder="Primeiro cateto"> <br><br>
+        
+        <label for="cat2">Digite o segundo cateto</label>
+        <input type="number" id="cat2" placeholder="Segundo cateto"> <br><br>
+        <!--Botão de Cálculo-->
+        <button onclick="calcularHipotenusa(event)">Calcular Hipotenusa</button>
+        <!--Texto Resultado-->
+        <p id="resultado"></p>
+        </div>
+        </div>
+        </form>
+        </section>
+
+    </main>
+
+</body>
+</html>

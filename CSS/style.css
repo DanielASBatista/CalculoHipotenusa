@@ -1,0 +1,275 @@
+/*ESTA É APENAS A ESTILIZAÇÃO DO SITE, NO OUTRO CSS É AS ANIMAÇÕES DA MUSA
+/*Paleta de cores*/
+:root {
+    --bege: #f5f0e1;
+    --azul-grego: #4a90e2;
+    --dourado: #c59c44;
+    --branco: #ffffff;
+    --cinza-texto: #333333;
+    --azulpetroleo: #234e7e;
+}
+/*Estiliazação Faixa do titulo*/
+header h1{
+    text-align: center;   
+    font-size: 80px;
+    text-shadow: 3px 3px var(--dourado);
+    margin-left: 290px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+    header{
+    background-color: var(--branco);
+    color: var(--cinza-texto);
+    padding: 10px;
+    height: 300px;
+    border: 3px solid black;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+}
+header p{
+    text-align: center;
+    font-size: 24px;
+    color: var(--cinza-texto);
+    margin-left: 290px;
+}
+body{
+    font-family: Georgia, serif;
+    background-image: url('../IMG/fundo.jpg');
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--cinza-texto);
+}
+/*Estilização do Menu*/
+nav{
+    background-color: var(--azul-grego);
+    border-radius: 12px;
+    padding: 1px 20px;
+    justify-content: left;
+    width: 300px;
+    height: 300px;
+    box-shadow: 4px 4px 8px rgba(255, 255, 255, 0.3);
+    border: 3px solid black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/*Os nav é a estilização de cada bloco dentro do menu*/
+nav a{
+    color: var(--branco);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background-color: var(--azul-grego);
+}
+/*Efeito sombreamento dourado*/
+nav a:hover{
+    background-color: var(--dourado);
+    color: var(--cinza-texto);
+}
+nav ul{
+    list-style-type: none;
+    font-size: 40px;
+    margin:0;
+    padding: 0;
+}
+nav li{
+    height: 100px;
+    line-height: 100px;
+}
+
+nav a{
+    text-align-last: center;
+    color: #000000;
+}
+
+nav a:hover{
+    background-color: var(--dourado);
+    color: var(--cinza-texto);
+}
+/*Efeito de opacidade*/
+@keyframes fadeIn{
+    form { opacity: 0;}
+    to { opacity: 1;}
+}
+/*A caixa de calculo onde está a estilização do espaço e dos caampos posicionamento e espaçamento*/
+form{
+    background-color: var(--dourado);
+    margin: 60px;
+    border-radius: 15px;
+    border: 3px solid;
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.15);
+    align-items: center;
+    padding: 100px 600px;
+    margin-left: 350px;
+    max-width: 300px;    
+    height: 600px;
+}
+form h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+form input{
+    border-radius: 2px;
+    width: 300px;
+    height: 50px;
+}
+form p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 34px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    color: var(--branco);
+    text-shadow: var(--cinza-texto) 3px 3px;   
+}
+form p{
+    opacity: 1;
+    transform: translateY(0);
+}
+input[type="number"] {
+  font-size: 24px; 
+  padding: 10px;
+  width: 200px;
+  border-radius: 10px;
+  border: 2px solid var(--azul-grego); /* Não apagar é a estilização do espaços*/
+}
+input:hover,  /*nao apagar*/
+input:focus {
+  background-color: var(--bege);
+  outline: none;
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+.form-horizontal {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+.campos {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+/*Efeitos dos campos de inserir valor e saida do resultado */
+.campos h2,
+.campos label,
+.campos input,
+.campos button,
+.campos p {
+  margin-bottom: 10px;
+}
+
+.campos input {
+  width: 250px;
+  padding: 10px;
+  font-size: 30px;
+  color: var(--cinza-texto);
+}
+.campos button {
+    border-radius: 2px;
+    width: 225px;
+    height: 50px;
+    border-color: var(--dourado);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: var(--branco);
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.campos button:hover {
+    background-color: var(--bege);
+    outline: none;
+    transform: scale(1.05);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+.campos label{
+    font-size: 20px;
+    color: var(--branco);
+    text-shadow: var(--cinza-texto) 3px 3px;
+}
+
+
+
+/* Estilização da página "Conheça a Musa" */
+.container-musa {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.imagem-musa {
+  width: 300px;
+  height: auto;
+  border-radius: 8px; /* arredonda cantinhos :3*/
+}
+
+.texto-musa {
+  flex: 1;
+  font-size: 30px;
+  color: var(--dourado);
+  text-shadow: var(--cinza-texto) 3px 3px;
+}
+
+
+/*Estilização da pagina "Aprenda mais!*/
+.saiba-container {
+  padding: 40px;
+  font-size: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.6em;
+  color: var(--cinza-texto);
+  text-shadow: var(--dourado) 1px 1px;
+}
+
+.saiba-container h2 {
+  font-size: 28px;
+  color:#000000;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.saiba-container p,
+.saiba-container li {
+  font-family: Georgia, serif;
+  color: #dc982a;
+}
+
+.saiba-container ol,
+.saiba-container ul {
+  padding-left: 20px;
+}
+
+.saiba-container hr {
+  border: none;
+  border-top: 2px dashed var(--azul-grego);
+  margin: 40px 0;
+}
+/*Estilização da pagina "Quem Somos" */
+.equipe-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px;
+  flex-wrap: wrap;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.1); /* opcional */
+}
+
+.membro {
+  width: 160px;
+  color: var(--branco);
+  text-shadow: var(--cinza-texto) 1px 1px;
+}
+
+.icone-membro {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid var(--dourado);
+  object-fit: cover;
+  margin-bottom: 15px;
+}
